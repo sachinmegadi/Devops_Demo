@@ -1,3 +1,5 @@
 This is newly created document in feature1 branch
 
 This line is created for second commit
+
+Added in commit A
