@@ -5,3 +5,4 @@ This line is created for second commit
 Added in commit A
 
 Added in commit B
+Manually added line
